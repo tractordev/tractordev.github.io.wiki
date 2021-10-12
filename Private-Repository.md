@@ -15,10 +15,15 @@ Next, we need to tell Git to use SSH instead of HTTPS when working with github.c
 ```
 git config --global url.git@github.com:.insteadOf https://github.com/
 ```
-Finally, we need to set an environment variable `GOPRIVATE` telling the Go tooling to expect a private repository for
+Last, we need to set an environment variable `GOPRIVATE` telling the Go tooling to expect a private repository for
 certain packages. In this case, packages on the `tractor.dev` domain. 
 ```
 export GOPRIVATE=tractor.dev/*
 ```
 For this to persist across terminal sessions, you'll need to add that export to your shell init scripts. On Mac, this
-is typically `~/.zshrc`. 
+is typically `~/.zshrc`.
+
+When everything is setup properly, you should be able to `go get` Tractor Toolkit:
+```
+go get tractor.dev/toolkit
+``` 
