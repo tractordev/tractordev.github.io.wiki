@@ -1,6 +1,6 @@
 Tractor Toolkit is currently a private repository. If you have access you can simply clone the repository to
-get a local copy. However, making programs with it requires you to allow the Go toolchain to be able to access it. 
-Otherwise you will get an error like this when it tries to pull it down as a dependency:
+get a local copy. However, making programs with it requires you to allow the Go toolchain to clone the repository
+as well. Otherwise, you will get an error like this when it tries to pull it down as a dependency:
 ```
 	git@github.com: Permission denied (publickey).
 	fatal: Could not read from remote repository.
