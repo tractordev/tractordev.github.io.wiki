@@ -21,6 +21,6 @@ A quality set of "how to use this feature of the language" examples.
 ## Learning platforms
 These are nice because they have everything set up already, you don't have to do any installs, and you can work from anywhere.
 - [Replit](https://replit.com/)
-Easy to use and get up and running, but you need to have bring your own learning material to the table.
+Easy to use and get up and running, but you need to bring your own learning material to the table.
 - [Exercism's Go Track](https://exercism.org/tracks/go/)
 They have an excellent golang track. You can complete exercises in browser and on you own machine. It is still in development so there are some rocky spots, but overall recommended.
